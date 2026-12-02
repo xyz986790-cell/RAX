@@ -153,13 +153,13 @@ const Philosophy = () => {
                     there exists pure platonic love at the very least, if not Love itself. Find Love. Protect those that Love. 
                     Help them without envy never to lose or abandon their Love. All find Love however fleetingly. 
                     Some only live their Egotistic lives loving themselves only. 
-                     <p className="text-muted-foreground leading-relaxed">
+                  </p>
+                  <p className="text-muted-foreground leading-relaxed">
                     Physical Love gently rises over nature and could create a planned 
                     child and the lovers would most likely create life. Platonic 
                     Love rising Egos' at the same plane leads to Nature possibly 
                     giving the precious keys to longevity.
                     </p>     
-                  </p>
                 </div>
 
                 <div className="bg-card p-8 rounded-lg shadow-sm border">
